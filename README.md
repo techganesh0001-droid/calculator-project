@@ -1,2 +1,2 @@
-# calculator-project1
+# calculator-project
 A simple Python calculator that performs basic arithmetic operations.
